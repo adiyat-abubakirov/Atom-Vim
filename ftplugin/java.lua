@@ -201,6 +201,10 @@ local config = {
             name = "JavaSE-21",
             path = vim.fn.glob(home .. "/.sdkman/candidates/java/21.0.7*", 1),
           },
+          {
+            name = "JavaSE-23",
+            path = vim.fn.glob(home .. "/.sdkman/candidates/java/23*", 1),
+          },
         },
       },
     },
